@@ -12,9 +12,9 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-4xl mx-auto"
+          className="text-center max-w-6xl mx-auto"
         >
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white sm:whitespace-nowrap">
             Data Analytics & SQL Professional Training
           </h1>
           <p className="mt-4 text-xl sm:text-2xl font-semibold text-accent">
