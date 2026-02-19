@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased text-text-dark bg-bg-soft;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

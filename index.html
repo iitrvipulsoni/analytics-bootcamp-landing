@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Analytics & SQL Professional Training</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B1F3A',
+            accent: '#2563EB',
+            highlight: '#10B981',
+            soft: '#F3F4F6',
+            charcoal: '#1F2937',
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .stat-num { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-soft text-charcoal antialiased">
+  <main>
+    <!-- 1. HERO -->
+    <section id="hero" class="bg-navy text-white py-20 md:py-28 px-4 md:px-8">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4">
+          Data Analytics & SQL Professional Training
+        </h1>
+        <p class="text-xl md:text-2xl text-blue-200 font-medium mb-4">
+          Master SQL. Build Real Projects. Become Job-Ready.
+        </p>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto mb-12">
+          An intensive 25-hour SQL-focused Data Analytics Bootcamp designed to transform beginners into confident, portfolio-ready Data Analysts.
+        </p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-3xl mx-auto">
+          <div class="fade-in">
+            <div class="stat-num text-3xl md:text-4xl font-bold text-accent" data-target="4">0</div>
+            <div class="text-sm text-gray-400 mt-1">Types of Analytics</div>
+          </div>
+          <div class="fade-in">
+            <div class="stat-num text-3xl md:text-4xl font-bold text-accent" data-target="5">0</div>
+            <div class="text-sm text-gray-400 mt-1">Core SQL Skill Areas</div>
+          </div>
+          <div class="fade-in">
+            <div class="stat-num text-3xl md:text-4xl font-bold text-accent" data-target="5">0</div>
+            <div class="text-sm text-gray-400 mt-1">Portfolio Project Options</div>
+          </div>
+          <div class="fade-in">
+            <div class="stat-num text-3xl md:text-4xl font-bold text-highlight" data-target="inf">0</div>
+            <div class="text-sm text-gray-400 mt-1">Career Opportunities</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHAT IS DATA ANALYTICS -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-white">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-10 text-center fade-in">
+          What is Data Analytics
+        </h2>
+        <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-start">
+          <div class="fade-in">
+            <p class="text-lg text-charcoal leading-relaxed">
+              Data Analytics is the systematic process of collecting, cleaning, transforming, and analyzing data to extract meaningful insights that drive business decisions.
+            </p>
+          </div>
+          <div class="fade-in">
+            <p class="text-navy font-semibold mb-4">It helps organizations:</p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 p-3 rounded-lg bg-soft hover:bg-gray-100 transition-colors duration-200">
+                <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold text-sm">1</span>
+                Improve revenue performance
+              </li>
+              <li class="flex items-center gap-3 p-3 rounded-lg bg-soft hover:bg-gray-100 transition-colors duration-200">
+                <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold text-sm">2</span>
+                Optimize operations
+              </li>
+              <li class="flex items-center gap-3 p-3 rounded-lg bg-soft hover:bg-gray-100 transition-colors duration-200">
+                <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold text-sm">3</span>
+                Understand customer behavior
+              </li>
+              <li class="flex items-center gap-3 p-3 rounded-lg bg-soft hover:bg-gray-100 transition-colors duration-200">
+                <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold text-sm">4</span>
+                Reduce risk
+              </li>
+              <li class="flex items-center gap-3 p-3 rounded-lg bg-soft hover:bg-gray-100 transition-colors duration-200">
+                <span class="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center text-accent font-bold text-sm">5</span>
+                Identify growth opportunities
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHY THIS BOOTCAMP -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-soft">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-10 text-center fade-in">
+          Why This Bootcamp is Different
+        </h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100">
+            <span class="text-highlight text-2xl font-bold">✔</span>
+            <h3 class="text-navy font-semibold mt-2">Portfolio-First Learning</h3>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100">
+            <span class="text-highlight text-2xl font-bold">✔</span>
+            <h3 class="text-navy font-semibold mt-2">Business-Based SQL Training</h3>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100">
+            <span class="text-highlight text-2xl font-bold">✔</span>
+            <h3 class="text-navy font-semibold mt-2">Choose Any 2 Projects from 5</h3>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100">
+            <span class="text-highlight text-2xl font-bold">✔</span>
+            <h3 class="text-navy font-semibold mt-2">Real Datasets, Not Toy Examples</h3>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100 sm:col-span-2 lg:col-span-1">
+            <span class="text-highlight text-2xl font-bold">✔</span>
+            <h3 class="text-navy font-semibold mt-2">Interview-Ready Preparation</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COURSE STRUCTURE -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-white">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-12 text-center fade-in">
+          Complete Course Structure (25 Hours)
+        </h2>
+        <div class="relative">
+          <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-accent/20 -translate-x-1/2 md:translate-x-0 md:left-4"></div>
+          <div class="space-y-8">
+            <div class="fade-in flex gap-6 relative pl-12 md:pl-12">
+              <span class="absolute left-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center text-sm font-bold">1</span>
+              <div>
+                <h3 class="font-semibold text-navy">Data Analytics Foundations</h3>
+                <p class="text-gray-600 text-sm mt-1">Core concepts and mindset for data-driven decisions.</p>
+              </div>
+            </div>
+            <div class="fade-in flex gap-6 relative pl-12 md:pl-12">
+              <span class="absolute left-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center text-sm font-bold">2</span>
+              <div>
+                <h3 class="font-semibold text-navy">SQL Fundamentals</h3>
+                <p class="text-gray-600 text-sm mt-1">Queries, filters, and data retrieval.</p>
+              </div>
+            </div>
+            <div class="fade-in flex gap-6 relative pl-12 md:pl-12">
+              <span class="absolute left-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center text-sm font-bold">3</span>
+              <div>
+                <h3 class="font-semibold text-navy">Advanced SQL for Business</h3>
+                <p class="text-gray-600 text-sm mt-1">Joins, aggregations, and business logic in SQL.</p>
+              </div>
+            </div>
+            <div class="fade-in flex gap-6 relative pl-12 md:pl-12">
+              <span class="absolute left-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center text-sm font-bold">4</span>
+              <div>
+                <h3 class="font-semibold text-navy">Business Data Analysis Projects</h3>
+                <p class="text-gray-600 text-sm mt-1">End-to-end analysis with real datasets.</p>
+              </div>
+            </div>
+            <div class="fade-in flex gap-6 relative pl-12 md:pl-12">
+              <span class="absolute left-0 w-8 h-8 rounded-full bg-highlight text-white flex items-center justify-center text-sm font-bold">5</span>
+              <div>
+                <h3 class="font-semibold text-navy">Portfolio & Career Development</h3>
+                <p class="text-gray-600 text-sm mt-1">Portfolio polish, resume, and interview prep.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 4 TYPES OF ANALYTICS -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-soft">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-4 text-center fade-in">
+          4 Types of Analytics
+        </h2>
+        <p class="text-center text-charcoal mb-10 fade-in">
+          You will master <strong class="text-accent">Descriptive</strong> and <strong class="text-accent">Diagnostic</strong> analytics using SQL.
+        </p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm border-l-4 border-accent">
+            <h3 class="font-semibold text-navy">Descriptive Analytics</h3>
+            <p class="text-sm text-gray-600 mt-2">What happened? Summarizing and visualizing past data.</p>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm border-l-4 border-accent">
+            <h3 class="font-semibold text-navy">Diagnostic Analytics</h3>
+            <p class="text-sm text-gray-600 mt-2">Why did it happen? Root cause and drill-down analysis.</p>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm border-l-4 border-gray-200">
+            <h3 class="font-semibold text-navy">Predictive Analytics</h3>
+            <p class="text-sm text-gray-600 mt-2">What might happen? Forecasting and modeling.</p>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-sm border-l-4 border-gray-200">
+            <h3 class="font-semibold text-navy">Prescriptive Analytics</h3>
+            <p class="text-sm text-gray-600 mt-2">What should we do? Recommendations and optimization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CORE SQL DOMAINS -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-white">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-10 text-center fade-in">
+          Core SQL Domains
+        </h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="fade-in bg-soft rounded-xl p-6">
+            <h3 class="font-semibold text-navy">Data Retrieval</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• SELECT, WHERE, ORDER BY</li>
+              <li>• Filtering and sorting</li>
+              <li>• Multiple tables</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6">
+            <h3 class="font-semibold text-navy">Data Aggregation</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• GROUP BY, HAVING</li>
+              <li>• COUNT, SUM, AVG</li>
+              <li>• KPIs and metrics</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6">
+            <h3 class="font-semibold text-navy">Data Relationships</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• JOINs (INNER, LEFT)</li>
+              <li>• Subqueries</li>
+              <li>• Relational logic</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6">
+            <h3 class="font-semibold text-navy">Advanced Analysis</h3>
+            <ul class="mt-3 text-sm text-gray-600 space-y-1">
+              <li>• Window functions</li>
+              <li>• CTEs</li>
+              <li>• Complex business queries</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PORTFOLIO PROJECTS -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-soft">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-4 text-center fade-in">
+          Portfolio Projects – Choose Any 2 of 5
+        </h2>
+        <p class="text-center text-lg text-charcoal mb-4 fade-in">
+          Build 2 Professional Portfolio Projects of Your Choice
+        </p>
+        <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto fade-in">
+          Select any 2 real-world business projects and build them end-to-end under guidance.
+        </p>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="fade-in bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+            <span class="inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-xs font-medium mb-3">Project 1</span>
+            <h3 class="font-semibold text-navy text-lg">E-Commerce Business Performance Analysis</h3>
+            <ul class="mt-4 text-sm text-gray-600 space-y-2">
+              <li>• Key KPIs analyzed</li>
+              <li>• Business insights</li>
+              <li>• SQL scripts</li>
+              <li>• Dashboard (Power BI / Tableau)</li>
+              <li>• GitHub documentation</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+            <span class="inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-xs font-medium mb-3">Project 2</span>
+            <h3 class="font-semibold text-navy text-lg">HR & Employee Attrition Analytics</h3>
+            <ul class="mt-4 text-sm text-gray-600 space-y-2">
+              <li>• Key KPIs analyzed</li>
+              <li>• Business insights</li>
+              <li>• SQL scripts</li>
+              <li>• Dashboard (Power BI / Tableau)</li>
+              <li>• GitHub documentation</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+            <span class="inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-xs font-medium mb-3">Project 3</span>
+            <h3 class="font-semibold text-navy text-lg">Customer Retention & Churn Analysis</h3>
+            <ul class="mt-4 text-sm text-gray-600 space-y-2">
+              <li>• Key KPIs analyzed</li>
+              <li>• Business insights</li>
+              <li>• SQL scripts</li>
+              <li>• Dashboard (Power BI / Tableau)</li>
+              <li>• GitHub documentation</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+            <span class="inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-xs font-medium mb-3">Project 4</span>
+            <h3 class="font-semibold text-navy text-lg">Financial Performance Dashboard</h3>
+            <ul class="mt-4 text-sm text-gray-600 space-y-2">
+              <li>• Key KPIs analyzed</li>
+              <li>• Business insights</li>
+              <li>• SQL scripts</li>
+              <li>• Dashboard (Power BI / Tableau)</li>
+              <li>• GitHub documentation</li>
+            </ul>
+          </div>
+          <div class="fade-in bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100 md:col-span-2 lg:col-span-1">
+            <span class="inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-xs font-medium mb-3">Project 5</span>
+            <h3 class="font-semibold text-navy text-lg">Marketing Campaign Performance Analysis</h3>
+            <ul class="mt-4 text-sm text-gray-600 space-y-2">
+              <li>• Key KPIs analyzed</li>
+              <li>• Business insights</li>
+              <li>• SQL scripts</li>
+              <li>• Dashboard (Power BI / Tableau)</li>
+              <li>• GitHub documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BUSINESS ANALYSIS METHODOLOGY -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-white">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-12 text-center fade-in">
+          Business Analysis Methodology
+        </h2>
+        <div class="flex flex-wrap justify-center gap-4 md:gap-2">
+          <div class="fade-in flex items-center">
+            <div class="bg-navy text-white rounded-lg px-4 py-3 text-center min-w-[140px]">
+              <span class="text-xs text-blue-200 block">Phase 1</span>
+              <span class="font-semibold">Problem Definition</span>
+            </div>
+            <span class="hidden md:inline text-gray-300 mx-1">→</span>
+          </div>
+          <div class="fade-in flex items-center">
+            <div class="bg-navy text-white rounded-lg px-4 py-3 text-center min-w-[140px]">
+              <span class="text-xs text-blue-200 block">Phase 2</span>
+              <span class="font-semibold">Data Understanding</span>
+            </div>
+            <span class="hidden md:inline text-gray-300 mx-1">→</span>
+          </div>
+          <div class="fade-in flex items-center">
+            <div class="bg-navy text-white rounded-lg px-4 py-3 text-center min-w-[140px]">
+              <span class="text-xs text-blue-200 block">Phase 3</span>
+              <span class="font-semibold">Data Querying</span>
+            </div>
+            <span class="hidden md:inline text-gray-300 mx-1">→</span>
+          </div>
+          <div class="fade-in flex items-center">
+            <div class="bg-navy text-white rounded-lg px-4 py-3 text-center min-w-[140px]">
+              <span class="text-xs text-blue-200 block">Phase 4</span>
+              <span class="font-semibold">KPI Development</span>
+            </div>
+            <span class="hidden md:inline text-gray-300 mx-1">→</span>
+          </div>
+          <div class="fade-in">
+            <div class="bg-highlight text-white rounded-lg px-4 py-3 text-center min-w-[140px]">
+              <span class="text-xs text-emerald-100 block">Phase 5</span>
+              <span class="font-semibold">Insight Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TOOLS -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-soft">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-6 text-center fade-in">
+          Tools You'll Use
+        </h2>
+        <div class="flex flex-wrap justify-center gap-3 mb-6 fade-in">
+          <span class="px-4 py-2 bg-white rounded-full text-navy font-medium shadow-sm border border-gray-100">MySQL</span>
+          <span class="px-4 py-2 bg-white rounded-full text-navy font-medium shadow-sm border border-gray-100">Google Sheets</span>
+          <span class="px-4 py-2 bg-white rounded-full text-navy font-medium shadow-sm border border-gray-100">Excel</span>
+          <span class="px-4 py-2 bg-white rounded-full text-navy font-medium shadow-sm border border-gray-100">Power BI</span>
+          <span class="px-4 py-2 bg-white rounded-full text-navy font-medium shadow-sm border border-gray-100">Tableau</span>
+          <span class="px-4 py-2 bg-white rounded-full text-navy font-medium shadow-sm border border-gray-100">GitHub</span>
+        </div>
+        <p class="text-center text-gray-600 text-sm fade-in">
+          Light alignment with Microsoft and Google certifications. Portfolio-first focus.
+        </p>
+      </div>
+    </section>
+
+    <!-- 10. LEARNING EXPERIENCE -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-white">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-10 text-center fade-in">
+          Learning Experience
+        </h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="fade-in bg-soft rounded-xl p-6 hover:bg-gray-100 transition-colors">
+            <h3 class="font-semibold text-navy">Live SQL Coding Sessions</h3>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6 hover:bg-gray-100 transition-colors">
+            <h3 class="font-semibold text-navy">Business Problem Solving</h3>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6 hover:bg-gray-100 transition-colors">
+            <h3 class="font-semibold text-navy">Hands-on Assignments</h3>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6 hover:bg-gray-100 transition-colors">
+            <h3 class="font-semibold text-navy">Mock Interviews</h3>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6 hover:bg-gray-100 transition-colors">
+            <h3 class="font-semibold text-navy">Instructor Feedback</h3>
+          </div>
+          <div class="fade-in bg-soft rounded-xl p-6 hover:bg-gray-100 transition-colors">
+            <h3 class="font-semibold text-navy">Real Dataset Case Studies</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CAREER OUTCOMES -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-soft">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-10 text-center fade-in">
+          Career Outcomes
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mb-12">
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Data Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Junior Data Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Business Intelligence Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">SQL Developer (Entry Level)</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Reporting Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Operations Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Marketing Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Product Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Financial Analyst</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Data Reporting Executive</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">MIS Executive</div>
+          <div class="fade-in bg-white rounded-lg px-4 py-3 text-sm font-medium text-navy">Analytics Associate</div>
+        </div>
+        <p class="text-navy font-semibold mb-4 text-center fade-in">Industries hiring:</p>
+        <div class="flex flex-wrap justify-center gap-3 fade-in">
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">Retail</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">Finance</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">Healthcare</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">E-Commerce</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">Technology</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">Consulting</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">EdTech</span>
+          <span class="px-3 py-1.5 bg-accent/10 text-accent rounded-full text-sm">Logistics</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. COURSE FORMAT -->
+    <section class="py-16 md:py-24 px-4 md:px-8 bg-white">
+      <div class="max-w-2xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy mb-4 text-center fade-in">
+          Course Format
+        </h2>
+        <p class="text-center text-charcoal mb-10 fade-in">25 Hours Total</p>
+        <div class="space-y-6 fade-in">
+          <div>
+            <div class="flex justify-between text-sm mb-1">
+              <span class="font-medium text-navy">60% Practical SQL</span>
+              <span class="text-gray-500">60%</span>
+            </div>
+            <div class="h-3 bg-soft rounded-full overflow-hidden">
+              <div class="h-full bg-accent rounded-full transition-all duration-1000" style="width: 60%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm mb-1">
+              <span class="font-medium text-navy">25% Project Building</span>
+              <span class="text-gray-500">25%</span>
+            </div>
+            <div class="h-3 bg-soft rounded-full overflow-hidden">
+              <div class="h-full bg-highlight rounded-full transition-all duration-1000" style="width: 25%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm mb-1">
+              <span class="font-medium text-navy">15% Career & Portfolio Development</span>
+              <span class="text-gray-500">15%</span>
+            </div>
+            <div class="h-3 bg-soft rounded-full overflow-hidden">
+              <div class="h-full bg-navy rounded-full transition-all duration-1000" style="width: 15%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. FINAL CTA -->
+    <section class="bg-navy text-white py-20 md:py-24 px-4 md:px-8">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="text-2xl md:text-3xl font-bold mb-4 fade-in">
+          Ready to Begin Your Journey?
+        </h2>
+        <p class="text-gray-300 text-lg mb-10 fade-in">
+          Transform your career with practical SQL mastery and real portfolio projects.
+        </p>
+        <p class="text-blue-200 font-semibold mb-6 fade-in">What's Next?</p>
+        <ul class="text-left space-y-4 mb-10 fade-in">
+          <li class="flex items-center gap-3">
+            <span class="text-highlight">✅</span>
+            Complete this demo class to understand the course structure
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-highlight">✅</span>
+            Ask any questions you have about the training
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-highlight">✅</span>
+            Enroll in the full certification program
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="text-highlight">✅</span>
+            Join a community of analytics professionals
+          </li>
+        </ul>
+        <p class="text-gray-400 text-sm fade-in">
+          Questions? Let's discuss how this course aligns with your career goals!
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var id = this.getAttribute('href');
+          if (id === '#') return;
+          e.preventDefault();
+          var el = document.querySelector(id);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Fade-in on scroll
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { rootMargin: '0px 0px -40px 0px', threshold: 0.1 }
+      );
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        observer.observe(el);
+      });
+
+      // Count-up for hero stats
+      function animateValue(el, end, duration) {
+        var start = 0;
+        var startTime = null;
+        function step(timestamp) {
+          if (!startTime) startTime = timestamp;
+          var progress = Math.min((timestamp - startTime) / duration, 1);
+          var easeOut = 1 - Math.pow(1 - progress, 2);
+          var current = Math.floor(easeOut * (end - start) + start);
+          el.textContent = current;
+          if (progress < 1) requestAnimationFrame(step);
+          else el.textContent = end === 'inf' ? '∞' : end;
+        }
+        requestAnimationFrame(step);
+      }
+
+      var heroSection = document.getElementById('hero');
+      var statsAnimated = false;
+      var statsObserver = new IntersectionObserver(
+        function (entries) {
+          if (!statsAnimated && entries[0].isIntersecting) {
+            statsAnimated = true;
+            document.querySelectorAll('#hero .stat-num[data-target]').forEach(function (el) {
+              var target = el.getAttribute('data-target');
+              if (target === 'inf') {
+                el.textContent = '∞';
+                return;
+              }
+              animateValue(el, parseInt(target, 10), 1500);
+            });
+          }
+        },
+        { threshold: 0.3 }
+      );
+      if (heroSection) statsObserver.observe(heroSection);
+    })();
+  </script>
+</body>
+</html>
